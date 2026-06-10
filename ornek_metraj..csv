@@ -1,5 +1,7 @@
-Malzeme,Harcanan_Miktar,Hedef_Miktar,Birim
-Hazir Beton,1200,5000,m3
-Nervurlu Demir,95,450,Ton
-Kalıp İşçiliği,2100,6000,m2
-Tuğla Duvar,850,3000,m2
+Malzeme_Adi,Birim,Harcanan_Miktar,Hedef_Miktar
+Beton (C30),m³,145,120
+Demir (Ø16),Ton,12,15
+Kalıp İşçiliği,m²,480,500
+Tuğla Duvar,m²,320,250
+İnce Sıva,m²,180,200
+Çimento,Torba,95,80
